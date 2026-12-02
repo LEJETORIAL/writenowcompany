@@ -82,7 +82,7 @@ function projectPage(item){
   return {
     section:'project', item, route:contentPath('project',item.id), noindex:!item.title,
     title:(item.title||fallbackTitle)+' | '+name,
-    description:description(item.intro,item.context,item.execution,item.result,
+    description:description(item.summary,item.intro,item.context,item.execution,item.result,
       (item.title||fallbackTitle)+' · '+[category,item.year,item.role].filter(Boolean).join(' · ')),
     image:image && {src:image.src, alt:projectImageAlt(item,image.src)||item.title},
     type:'WebPage'

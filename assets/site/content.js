@@ -25,6 +25,7 @@ function normalizePostListData(data){
 function normalizeProjectRecord(raw){
   if(!raw||typeof raw!=='object') return raw;
   const sec=(raw.sectionImages&&typeof raw.sectionImages==='object')?raw.sectionImages:{};
+  const summary=String(raw.summary??'').trim();
   const executionImages=Array.isArray(raw.executionImages)
     ? raw.executionImages
     : String(raw.executionImages||'').trim()
@@ -43,6 +44,7 @@ function normalizeProjectRecord(raw){
     thumb:String(raw.thumb||raw.prjThumb||'').trim(),
     thumbAlt:String(raw.thumbAlt||'').trim(),
     imageAlts:raw.imageAlts||{},
+    ...(summary&&{summary}),
     intro:String(raw.intro||raw.desc||'').trim(),
     desc:String(raw.desc||raw.intro||'').trim(),
     context:String(raw.context||'').trim(),
@@ -302,6 +304,7 @@ function renderProjectDetail(item){
   let html='';
   html+=renderProjectHero(item);
   html+=`<header class="pd-header"><h1 class="project-detail-title" id="projectTitle">${data.title ? projectEsc(data.title) : `<span aria-hidden="true">—</span><span class="visually-hidden">프로젝트 ${projectEsc(data.id)}</span>`}</h1>`;
+  if(data.summary) html+=`<p class="pd-intro">${projectNl(data.summary)}</p>`;
   if(introRaw) html+=`<p class="pd-intro">${projectNl(introRaw)}</p>`;
   html+='<dl class="pd-meta-strip">';
   html+=`<div><dt>AGENCY + CLIENT</dt><dd>${projectEsc(agencyClient||'—')}</dd></div>`;
