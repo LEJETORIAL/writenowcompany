@@ -1,8 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://writenowcompany.com/</loc>
-  </url>
-
+  <url><loc>https://writenowcompany.com/</loc></url>
+  <url><loc>https://writenowcompany.com/about/</loc></url>
+  <url><loc>https://writenowcompany.com/project/</loc></url>
+  <url><loc>https://writenowcompany.com/services/</loc></url>
+  <url><loc>https://writenowcompany.com/column/</loc></url>
+  <url><loc>https://writenowcompany.com/play/</loc></url>
+  <url><loc>https://writenowcompany.com/project/8/</loc></url>
+  <url><loc>https://writenowcompany.com/project/7/</loc></url>
+  <url><loc>https://writenowcompany.com/project/1/</loc></url>
+  <url><loc>https://writenowcompany.com/project/2/</loc></url>
+  <url><loc>https://writenowcompany.com/project/3/</loc></url>
+  <url><loc>https://writenowcompany.com/project/5/</loc></url>
+  <url><loc>https://writenowcompany.com/column/1/</loc></url>
 </urlset>

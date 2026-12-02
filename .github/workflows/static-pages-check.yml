@@ -1,0 +1,19 @@
+name: Check generated HTML
+
+on:
+  pull_request:
+  push:
+    branches-ignore:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node --check assets/site/content.js
+      - run: node --check assets/site/site.js
+      - run: node _site-src/build.cjs --check
